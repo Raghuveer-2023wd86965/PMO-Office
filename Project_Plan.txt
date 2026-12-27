@@ -1,0 +1,6 @@
+PMO-Office Project Plan
+Student: Kadaru Raghuveer (2023WD86965)
+
+Phase 1: Requirements & Baseline Inventory
+Phase 2: Execution & Milestone Tracking
+Phase 3: Review & Closure
